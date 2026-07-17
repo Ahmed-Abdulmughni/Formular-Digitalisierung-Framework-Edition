@@ -1,0 +1,36 @@
+version: '3.9'
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Containerfile
+    container_name: formular-backend
+    working_dir: /app
+    command: ['node', 'jfs-server.js']
+    ports:
+      - '5050:5050'
+    environment:
+      NODE_ENV: development
+      PORT: 5050
+      JWT_SECRET: ${JWT_SECRET}
+      MANAGER_USERNAME: ${MANAGER_USERNAME}
+      MANAGER_PASSWORD: ${MANAGER_PASSWORD}
+      GITLAB_BASE_URL: ${GITLAB_BASE_URL:-https://gitlab.example.com}
+      GITLAB_PROJECT_ID: ${GITLAB_PROJECT_ID}
+      GITLAB_BRANCH: ${GITLAB_BRANCH:-main}
+      GITLAB_TOKEN: ${GITLAB_TOKEN}
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Containerfile
+    container_name: formular-frontend
+    working_dir: /app
+    command: ['npm', 'run', 'dev', '--', '--host', '0.0.0.0', '--port', '3444']
+    ports:
+      - '3444:3444'
+    environment:
+      VITE_API_BASE_URL: http://localhost:5050
+    depends_on:
+      - backend

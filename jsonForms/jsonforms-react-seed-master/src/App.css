@@ -1,0 +1,147 @@
+html {
+  font-size: 16px;
+}
+
+.App {
+  text-align: center;
+  margin-bottom: 0.5em;
+}
+
+.App-logo {
+  animation: App-logo-spin infinite 20s linear;
+  height: 80px;
+}
+
+.App-header {
+  background-color: #222;
+  padding: 20px;
+  color: white;
+}
+
+.App-title {
+  font-size: 1.5em;
+}
+
+.App-intro {
+  font-size: large;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ---------- Shared form styling: Dozentenblatt + Zuarbeitsblatt ---------- */
+
+.dozentenblatt-page,
+.zuarbeitsblatt-page {
+  padding-bottom: 48px;
+}
+
+/* JsonForms groups/cards */
+.dozentenblatt-page .MuiPaper-root,
+.zuarbeitsblatt-page .MuiPaper-root {
+  box-shadow: none !important;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px !important;
+}
+
+/* Cards spacing */
+.dozentenblatt-page .MuiPaper-root,
+.dozentenblatt-page .MuiCard-root,
+.zuarbeitsblatt-page .MuiPaper-root,
+.zuarbeitsblatt-page .MuiCard-root {
+  margin-bottom: 16px;
+}
+
+/* Group titles */
+.dozentenblatt-page .MuiTypography-h5,
+.dozentenblatt-page .MuiTypography-h6,
+.zuarbeitsblatt-page .MuiTypography-h5,
+.zuarbeitsblatt-page .MuiTypography-h6 {
+  font-weight: 600 !important;
+  letter-spacing: -0.01em;
+}
+
+/* Form field spacing */
+.dozentenblatt-page .MuiFormControl-root,
+.zuarbeitsblatt-page .MuiFormControl-root {
+  margin-top: 6px !important;
+  margin-bottom: 6px !important;
+}
+
+/* Input shape */
+.dozentenblatt-page .MuiOutlinedInput-root,
+.zuarbeitsblatt-page .MuiOutlinedInput-root {
+  border-radius: 10px !important;
+  background: #fff;
+}
+
+/* Label size */
+.dozentenblatt-page .MuiInputLabel-root,
+.zuarbeitsblatt-page .MuiInputLabel-root {
+  font-size: 0.92rem;
+}
+
+/* Array accordions */
+.dozentenblatt-page .MuiAccordion-root,
+.zuarbeitsblatt-page .MuiAccordion-root {
+  box-shadow: none !important;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px !important;
+  margin-bottom: 12px !important;
+  overflow: hidden;
+}
+
+.dozentenblatt-page .MuiAccordion-root::before,
+.zuarbeitsblatt-page .MuiAccordion-root::before {
+  display: none;
+}
+
+.dozentenblatt-page .MuiAccordionSummary-root,
+.zuarbeitsblatt-page .MuiAccordionSummary-root {
+  min-height: 52px !important;
+  background: #fafafa;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.dozentenblatt-page .MuiAccordionSummary-content,
+.zuarbeitsblatt-page .MuiAccordionSummary-content {
+  margin: 10px 0 !important;
+}
+
+.dozentenblatt-page .MuiAccordionDetails-root,
+.zuarbeitsblatt-page .MuiAccordionDetails-root {
+  padding: 18px !important;
+}
+
+/* Buttons */
+.dozentenblatt-page .MuiButton-root,
+.zuarbeitsblatt-page .MuiButton-root {
+  border-radius: 10px !important;
+  text-transform: none !important;
+  font-weight: 600 !important;
+}
+
+/* Icon buttons */
+.dozentenblatt-page .MuiIconButton-root,
+.zuarbeitsblatt-page .MuiIconButton-root {
+  border-radius: 10px !important;
+}
+
+/* Reduce vertical whitespace */
+.dozentenblatt-page .MuiGrid-root,
+.zuarbeitsblatt-page .MuiGrid-root {
+  row-gap: 8px;
+}
+
+/* Tables inside custom controls */
+.dozentenblatt-page table,
+.zuarbeitsblatt-page table {
+  border-radius: 12px;
+  overflow: hidden;
+}

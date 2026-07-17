@@ -1,0 +1,210 @@
+{
+  "type": "Control",
+  "label": "Zuarbeitsblätter",
+  "scope": "#",
+  "options": {
+    "elementLabelProp": "modul.modulnr",
+    "detail": {
+      "type": "VerticalLayout",
+      "elements": [
+        {
+          "type": "Group",
+          "label": "Stammdaten",
+          "elements": [
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                { "type": "Control", "scope": "#/properties/modul/properties/fakultaet" },
+                { "type": "Control", "scope": "#/properties/modul/properties/studiengang" },
+                { "type": "Control", "scope": "#/properties/modul/properties/fs" },
+                { "type": "Control", "scope": "#/properties/modul/properties/gruppen" }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Group",
+          "label": "Modul & Lehrveranstaltung",
+          "elements": [
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                { "type": "Control", "scope": "#/properties/modul/properties/modulnr" },
+                { "type": "Control", "scope": "#/properties/modul/properties/modulname" },
+                { "type": "Control", "scope": "#/properties/modul/properties/lehrveranstaltung" }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Group",
+          "label": "SWS & Räume & Technik",
+          "elements": [
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                { "type": "Control", "scope": "#/properties/modul/properties/swsVorlesung" },
+                { "type": "Control", "scope": "#/properties/modul/properties/swsSeminar" },
+                { "type": "Control", "scope": "#/properties/modul/properties/swsPraktikum" }
+              ]
+            },
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                { "type": "Control", "scope": "#/properties/modul/properties/raumV" },
+                { "type": "Control", "scope": "#/properties/modul/properties/raumS" },
+                { "type": "Control", "scope": "#/properties/modul/properties/raumP" }
+              ]
+            },
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                { "type": "Control", "scope": "#/properties/modul/properties/technikV" },
+                { "type": "Control", "scope": "#/properties/modul/properties/technikS" },
+                { "type": "Control", "scope": "#/properties/modul/properties/technikP" }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Group",
+          "label": "Planung",
+          "elements": [
+            { "type": "Control", "scope": "#/properties/modul/properties/planungshinweise" },
+            { "type": "Control", "scope": "#/properties/modul/properties/wochenraster" }
+          ]
+        },
+        {
+          "type": "Group",
+          "label": "Personen",
+          "elements": [
+            {
+              "type": "Control",
+              "scope": "#/properties/modul/properties/lesende",
+              "options": {
+                "elementLabelProp": "name",
+                "detail": {
+                  "type": "VerticalLayout",
+                  "elements": [
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        { "type": "Control", "scope": "#/properties/titel" },
+                        { "type": "Control", "scope": "#/properties/name", "options": { "dozentAutocomplete": true } }
+                      ]
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/gruppen",
+                      "options": {
+                        "elementLabelProp": "gruppenBezeichnung",
+                        "detail": {
+                          "type": "HorizontalLayout",
+                          "elements": [
+                            { "type": "Control", "scope": "#/properties/gruppenBezeichnung" },
+                            { "type": "Control", "scope": "#/properties/teilnehmerzahl" },
+                            { "type": "Control", "scope": "#/properties/hinweise" }
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/modul/properties/seminarleiter",
+              "options": {
+                "elementLabelProp": "name",
+                "detail": {
+                  "type": "VerticalLayout",
+                  "elements": [
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        { "type": "Control", "scope": "#/properties/titel" },
+                        { "type": "Control", "scope": "#/properties/name", "options": { "dozentAutocomplete": true } }
+                      ]
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/gruppen",
+                      "options": {
+                        "elementLabelProp": "gruppenBezeichnung",
+                        "detail": {
+                          "type": "HorizontalLayout",
+                          "elements": [
+                            { "type": "Control", "scope": "#/properties/gruppenBezeichnung" },
+                            { "type": "Control", "scope": "#/properties/teilnehmerzahl" },
+                            { "type": "Control", "scope": "#/properties/hinweise" }
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/modul/properties/praktikumsleiter",
+              "options": {
+                "elementLabelProp": "name",
+                "detail": {
+                  "type": "VerticalLayout",
+                  "elements": [
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        { "type": "Control", "scope": "#/properties/titel" },
+                        { "type": "Control", "scope": "#/properties/name", "options": { "dozentAutocomplete": true } }
+                      ]
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/gruppen",
+                      "options": {
+                        "elementLabelProp": "gruppenBezeichnung",
+                        "detail": {
+                          "type": "HorizontalLayout",
+                          "elements": [
+                            { "type": "Control", "scope": "#/properties/gruppenBezeichnung" },
+                            { "type": "Control", "scope": "#/properties/teilnehmerzahl" },
+                            { "type": "Control", "scope": "#/properties/hinweise" }
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "Group",
+          "label": "Unterschriften & Termine",
+          "elements": [
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                { "type": "Control", "scope": "#/properties/modul/properties/name" },
+                { "type": "Control", "scope": "#/properties/modul/properties/unterschrift" },
+                { "type": "Control", "scope": "#/properties/modul/properties/rueckgabedatum" }
+              ]
+            },
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                { "type": "Control", "scope": "#/properties/modul/properties/profUnterschrift" },
+                { "type": "Control", "scope": "#/properties/modul/properties/dekanUnterschrift" },
+                { "type": "Control", "scope": "#/properties/modul/properties/datumUnterschrift" }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

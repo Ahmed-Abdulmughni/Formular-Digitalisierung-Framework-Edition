@@ -1,0 +1,13 @@
+.DS_Store
+**/.DS_Store
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+__pycache__/
+*.py[cod]
+*.log
+.env
+.env.*
+!.env.example
